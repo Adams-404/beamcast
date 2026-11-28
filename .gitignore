@@ -1,0 +1,22 @@
+# Local tooling and build artifacts
+.tools/
+bin/
+dist/
+beamcast
+
+# Dependencies
+node_modules/
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# TLS certs generated locally
+certs/
+*.pem
+*.crt
+*.key
